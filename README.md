@@ -5,7 +5,7 @@ API REST desenvolvida em **Kotlin + Spring Boot** para gerenciar perfis de usuá
 
 ---
 
-## 🚀 Tecnologias
+##  Tecnologias
 - **Kotlin**
 - **Spring Boot 3**
 - **Spring Security (JWT)**
@@ -15,7 +15,7 @@ API REST desenvolvida em **Kotlin + Spring Boot** para gerenciar perfis de usuá
 
 ---
 
-## 📂 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 GitHub-profile-manager/
@@ -84,7 +84,7 @@ docker run --name githubdb -e POSTGRES_USER=admin -e POSTGRES_PASSWORD=admin -e 
 ```
 
 A API ficará disponível em:  
-👉 `http://localhost:8080`
+ `http://localhost:8080`
 
 ---
 
